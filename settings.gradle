@@ -13,4 +13,4 @@ dependencyResolutionManagement {
     }
 }
 rootProject.name = "LocalTracker"
-include ':app'
+include ':aplikasi'
