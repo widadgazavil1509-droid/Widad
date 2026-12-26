@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "416867807430",
+    "project_id": "localtracker-a6339",
+    "storage_bucket": "localtracker-a6339.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:416867807430:android:1ab1f839a751a603d0e7c7",
+        "android_client_info": {
+          "package_name": "com.example.localtracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCkoYgsk_b3VQD7HuZZnF3Noh9SSje2CKQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
